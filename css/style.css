@@ -2,3 +2,48 @@
     margin: 0;
     padding: 0;
 }
+body{
+    text-align: center justify;
+    background: linear-gradient(to left, beige, purple);
+}
+nav{
+    
+    font-weight: bold;
+    background: linear-gradient(to right, beige 30%, purple 70%);
+    width: 100vw;
+    gap: 50px;
+    padding: 18px;
+}
+a{
+    border-radius: 18px;
+    padding: 10px;
+    text-decoration: none;
+    color: antiquewhite;
+    background-color: rgb(63, 0, 63);
+}
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+}
+h1{
+    color: rgb(78, 0, 78);
+}
+button{
+    padding: 12px;
+    background-color: beige;
+    border-radius: 18px;
+    font-weight: bold;
+    color: rgb(63, 0, 63);
+    border-color: purple;
+}
+footer{
+    text-align: center;
+    margin-top: 450px;
+}
+.cat_img{
+    width: 300px;
+    height: auto;
+}
+
